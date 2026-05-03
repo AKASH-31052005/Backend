@@ -10,8 +10,8 @@ const testLogin = async () => {
         await mongoose.connect(process.env.MONGODB_URI);
         console.log('Connected to DB');
 
-        const email = 'hr@company.com';
-        const password = 'password123';
+        const email = 'akashnatarajan3105@gmail.com';
+        const password = '31MAY2005';
 
         const user = await User.findOne({ email }).select('+password');
 
