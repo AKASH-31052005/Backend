@@ -33,9 +33,15 @@ app.get('/api/health', (req, res) => {
     });
 });
 
+const path = require('path');
+
 // Mount routes
 app.use('/api/auth', require('./routes/authRoutes'));
 app.use('/api/candidates', require('./routes/candidateRoutes'));
+app.use('/api/upload', require('./routes/uploadRoutes'));
+
+// Serve static files from uploads folder
+app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 // 404 handler
 app.use((req, res, next) => {

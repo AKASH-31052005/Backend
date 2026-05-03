@@ -14,8 +14,8 @@ mongoose.connect(process.env.MONGODB_URI);
 const users = [
     {
         name: 'HR Manager',
-        email: 'hr@company.com',
-        password: 'password123',
+        email: 'akashnatarajan3105@gmail.com',
+        password: '31MAY2005',
         role: 'HR'
     },
     {
@@ -151,8 +151,8 @@ const importData = async () => {
 
         console.log('\n=== Login Credentials ===');
         console.log('HR Account:');
-        console.log('  Email: hr@company.com');
-        console.log('  Password: password123');
+        console.log('  Email: akashnatarajan3105@gmail.com');
+        console.log('  Password: 31MAY2005');
         console.log('\nRecruiter Account:');
         console.log('  Email: recruiter@company.com');
         console.log('  Password: password123');
